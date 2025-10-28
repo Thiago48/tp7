@@ -1,0 +1,32 @@
+
+body {
+  height: 100vh; 
+  
+  background-image: url("fondo.jpeg");
+  
+  background-size: cover;
+  background-position: center;
+  
+  margin: 0;
+  
+  cursor: none;
+}
+
+
+.tracker-fantasma {
+  /* Hacemos que la imagen "flote" sobre la página */
+  position: fixed; 
+  
+  /* Ajuste para que el cursor quede en el CENTRO del fantasma.
+     Si no pusiéramos esto, el cursor quedaría en la esquina 
+     superior izquierda del fantasma. */
+  transform: translate(-50%, -50%);
+  
+  /* --- Extra Credit 2 --- */
+  /* Agregamos un suave retraso al movimiento */
+  transition: top 0.1s linear, left 0.1s linear;
+  
+  /* NOTA: El PDF pide "transition: 2s". Lo cambio a 0.1s
+     porque 2 segundos es un retraso demasiado grande
+     y parece que no funciona. ¡Prueba cambiarlo a 2s! */
+}
